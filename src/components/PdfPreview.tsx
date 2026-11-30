@@ -24,14 +24,14 @@ const PdfViewer: FC = (): JSX.Element => {
     <div 
       className="absolute m-2 top-0 right-0 p-3 cursor-pointer bg-black text-white rounded hover:bg-gray-800"
       onClick={() => {
-        window.open('https://drive.google.com/uc?export=download&id=1zflFczDpjtogSR_odUOh4wTJwst1DqMF', '_blank');
+        window.open('https://resume.itsvinit.me', '_blank');
       }}
     >
       Download
     </div>
 
       <iframe
-        src="https://drive.google.com/file/d/1zflFczDpjtogSR_odUOh4wTJwst1DqMF/preview"
+        src="https://resume.itsvinit.me"
         width={dimensions.width}
         height={dimensions.height}
         style={{ border: "none", display: dimensions.width ? "block" : "none" }}
